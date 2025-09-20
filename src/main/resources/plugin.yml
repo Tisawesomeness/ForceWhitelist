@@ -1,0 +1,22 @@
+name: ForceWhitelist
+description: "Add to whitelist without talking to Mojank"
+authors: [ Tis_awesomeness ]
+website: "tis.codes"
+version: '1.0.0'
+main: com.tisawesomeness.forcewhitelist.ForceWhitelist
+api-version: '1.13'
+commands:
+  forcewhitelist:
+    description: "ForceWhitelist command"
+    aliases: [ fw ]
+    permission: forcewhitelist.forcewhitelist
+    permission-message: "§cYou do not have permission to use this command."
+permissions:
+  forcewhitelist.*:
+    description: "Shortcut for all ForceWhitelist permissions"
+    default: op
+    children:
+      forcewhitelist.forcewhitelist: true
+  forcewhitelist.forcewhitelist:
+    description: "Allows /forcewhitelist"
+    default: op
